@@ -35,11 +35,11 @@ I bridge the gap between complex software engineering and high-impact business o
 ### Databases
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/mongodb-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%23003B57.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 
----
+<!------->
 
-## How I Ship (Idea to Production)
+<!--## How I Ship (Idea to Production)-->
 
-![Idea to Production](/imgs/Full-stack-build-2026-11-24-063531.png)
+<!--![Idea to Production](/imgs/Full-stack-build-2026-11-24-063531.png)-->
 
 ---
 
